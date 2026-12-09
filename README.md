@@ -1,2 +1,40 @@
 # SoftwareForHaikuOS
 Software For Haiku OS 64bit
+
+https://www.iacosoft.com
+
+https://www.iacosoft.com/home/haiku.asp
+
+GI Mine Game per Haiku OS 64 bit
+
+GI Mine è un gioco gratuito (freeware) di logica e intelligenza ispirato al celebre classico Campo Minato.
+Il giocatore deve scoprire tutte le caselle di una griglia rettangolare evitando di cliccare su quelle che nascondono le mine, pena l'esplosione e la fine immediata della partita.Cliccando su una casella sicura appare un numero da 1 a 8 che indica quante mine si trovano nei quadrati adiacenti, mentre le aree completamente libere vengono rivelate in automatico.
+
+Sviluppato interamente in C++ nativo utilizzando le API di sistema di Haiku (BeAPI),
+Il gioco è leggero, reattivo e perfettamente integrato con l'ambiente grafico del sistema operativo.
+
+
+GI Mine Game per Haiku
+
+
+gimine-1.0.0-1-x86_64.hpkg 295 KB
+
+
+Release compilata il 07 Dic 2026
+
+
+GI Scopa Game per Haiku OS 64 bit
+
+Sfida il computer al più classico dei giochi di carte italiani direttamente sul tuo desktop Haiku!
+
+Sviluppato interamente in C++ nativo utilizzando le API di sistema di Haiku (BeAPI),
+Scopa Game è leggero, reattivo e perfettamente integrato con l'ambiente grafico del sistema operativo.
+
+
+GI Scopa Game per Haiku
+
+scopagame-1.0.0-1-x86_64.hpkg 796 KB
+
+
+
+Release compilata il 25 Nov 2026
