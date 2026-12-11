@@ -5,6 +5,8 @@ https://www.iacosoft.com
 
 https://www.iacosoft.com/home/haiku.asp
 
+--------------------------------------------------------------------------------
+
 GI Mine Game per Haiku OS 64 bit
 
 GI Mine è un gioco gratuito (freeware) di logica e intelligenza ispirato al celebre classico Campo Minato.
@@ -14,14 +16,12 @@ Sviluppato interamente in C++ nativo utilizzando le API di sistema di Haiku (BeA
 Il gioco è leggero, reattivo e perfettamente integrato con l'ambiente grafico del sistema operativo.
 
 
-GI Mine Game per Haiku
-
-
 gimine-1.0.0-1-x86_64.hpkg 295 KB
-
 
 Release compilata il 07 Dic 2026
 
+
+--------------------------------------------------------------------------------
 
 GI Scopa Game per Haiku OS 64 bit
 
@@ -30,11 +30,22 @@ Sfida il computer al più classico dei giochi di carte italiani direttamente sul
 Sviluppato interamente in C++ nativo utilizzando le API di sistema di Haiku (BeAPI),
 Scopa Game è leggero, reattivo e perfettamente integrato con l'ambiente grafico del sistema operativo.
 
-
-GI Scopa Game per Haiku
-
 scopagame-1.0.0-1-x86_64.hpkg 796 KB
 
-
-
 Release compilata il 25 Nov 2026
+
+
+--------------------------------------------------------------------------------
+GI Tressette a Perdere per Haiku OS 64 bit
+
+È una versione digitale gratuita, leggera e in stile retrò del celebre gioco di carte italiano.
+ 
+Caratteristiche principali:
+
+A differenza del Tressette classico a coppie, questa versione propone la variante "a perdere": l'obiettivo non è accumulare punti, ma evitarli. La partita termina quando un giocatore raggiunge i 51 punti e vince chi ne ha totalizzati di meno.
+L'utente sfida l'intelligenza artificiale del computer, che gestisce contemporaneamente tre avversari distinti al tavolo.
+Scritto in C++, il programma pesa pochissimo (circa 1 MB).
+
+tressette-1.0.0-1-x86_64.hpkg 779 KB
+
+Release compilata il 10 Dic 2026
