@@ -16,6 +16,7 @@ Man mano che si avanza, la sequenza diventa progressivamente più lunga e impegn
 
 sequencememory-1.0.0-1-x86_64.hpkg 268 KB
 
+Release compilata il 15 Dic 2026
 
 --------------------------------------------------------------------------------
 
@@ -32,7 +33,7 @@ gimine-1.0.0-1-x86_64.hpkg 295 KB
 
 Release compilata il 07 Dic 2026
 
-Release compilata il 15 Dic 2026
+
 --------------------------------------------------------------------------------
 
 GI Scopa Game per Haiku OS 64 bit
