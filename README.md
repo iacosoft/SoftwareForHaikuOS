@@ -6,6 +6,18 @@ https://www.iacosoft.com
 https://www.iacosoft.com/home/haiku.asp
 
 --------------------------------------------------------------------------------
+GI Sequence Memory per Haiku OS 64 bit
+
+Gioco ideato per stimolare la concentrazione e tenere in allenamento la memoria visiva a breve termine.
+
+Come funziona: osservare con attenzione la sequenza di colori mostrata sullo schermo e ripetere esattamente lo stesso ordine cliccando sui riquadri colorati corrispondenti.
+Man mano che si avanza, la sequenza diventa progressivamente più lunga e impegnativa, mettendo alla prova i riflessi e la capacità di memorizzazione.
+
+
+sequencememory-1.0.0-1-x86_64.hpkg 268 KB
+
+
+--------------------------------------------------------------------------------
 
 GI Mine Game per Haiku OS 64 bit
 
@@ -20,7 +32,7 @@ gimine-1.0.0-1-x86_64.hpkg 295 KB
 
 Release compilata il 07 Dic 2026
 
-
+Release compilata il 15 Dic 2026
 --------------------------------------------------------------------------------
 
 GI Scopa Game per Haiku OS 64 bit
