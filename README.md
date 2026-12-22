@@ -6,6 +6,15 @@ https://www.iacosoft.com
 https://www.iacosoft.com/home/haiku.asp
 
 --------------------------------------------------------------------------------
+GI 7Mezzo per Haiku OS 64 bit
+
+Classico gioco di carte natalizio che ti permette di sfidare il computer seguendo le regole tradizionali del Sette e Mezzo, risultando ideale per passare il tempo o affinare le proprie strategie.
+
+7mezzo-1.0.0-1-x86_64.hpkg 807 KB
+
+Release compilata il 17 Dic 2026
+
+--------------------------------------------------------------------------------
 GI Sequence Memory per Haiku OS 64 bit
 
 Gioco ideato per stimolare la concentrazione e tenere in allenamento la memoria visiva a breve termine.
