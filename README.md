@@ -6,6 +6,18 @@ https://www.iacosoft.com
 https://www.iacosoft.com/home/haiku.asp
 
 --------------------------------------------------------------------------------
+GI Poker per Haiku OS 64 bit
+
+GI Poker è un simulatore di video poker pensato per ricreare l'esperienza delle classiche macchinette da sala giochi degli anni '70 e '80.
+Non prevede sfide contro avversari umani, ma una partita diretta contro il computer. Dopo aver impostato la puntata virtuale, il software distribuisce casualmente cinque carte e permette di sostituire quelle desiderate per provare a chiudere un punto vincente (dalla Coppia fino alla Scala Reale).
+ 
+Il programma ha scopo puramente ricreativo: non utilizza denaro reale e non prevede vincite o perdite effettive.
+
+poker-1.0.0-1-x86_64.hpkg 402 KB
+
+Release compilata il 26 Dic 2026
+
+--------------------------------------------------------------------------------
 GI 7Mezzo per Haiku OS 64 bit
 
 Classico gioco di carte natalizio che ti permette di sfidare il computer seguendo le regole tradizionali del Sette e Mezzo, risultando ideale per passare il tempo o affinare le proprie strategie.
